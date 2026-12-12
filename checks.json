@@ -1,0 +1,36 @@
+{
+  "python": "3.12.10",
+  "output": "LF",
+  "checks": [
+    {
+      "command": "python -B -X utf8 conflict/replay.py",
+      "exit": 0,
+      "stdout_sha256": "8de49bc4d0f1a7ebd6dcc55cba6410f3b134ffc81dce7a669835edee54ea1ffd"
+    },
+    {
+      "command": "python -B -X utf8 cycle/replay.py",
+      "exit": 0,
+      "stdout_sha256": "ecd62b636f2fe7613637bb5573d30d213c08e7ab2402ffb2d990765337405f8f"
+    },
+    {
+      "command": "python -B -X utf8 cycle/cycle_tool.py detect --points 0 1 2 3 6",
+      "exit": 0,
+      "stdout_sha256": "3a43234cbd0c00bfb965512c776d9b00381e3842d6174908ce58227873eb5dd9"
+    },
+    {
+      "command": "python -B -X utf8 cycle/cycle_tool.py verify cycle/ap-certificate.json",
+      "exit": 0,
+      "stdout_sha256": "94d46bdb1950da3707728ea63e4201b6b481a5b0fdf4dc2ff53f5ae5503f4fed"
+    },
+    {
+      "command": "python -B -X utf8 sidon/verify.py",
+      "exit": 0,
+      "stdout_sha256": "52257199084c31a2ed3e4f9f65d8876e97edbca8f628c82458b4a198474bb6c1"
+    },
+    {
+      "command": "python -B -X utf8 sidon/independent.py",
+      "exit": 0,
+      "stdout_sha256": "37e32ae45ce22e02826051281f324fb090886ec06b397ecfc5e552b4985d51d6"
+    }
+  ]
+}
